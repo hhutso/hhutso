@@ -1,20 +1,26 @@
-## Hi :)
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1200&color=E8837C&center=true&vCenter=true&width=520&lines=Hi!+I'm+Hailey+%E2%9C%A9;Researching+how+humans+and+AI+get+along" alt="typing animation" />
 
-Incoming Masters of Computer Science Student
 
-B.S Computer Science in Software Development from [New Mexico State University](https://www.nmsu.edu/)
+<p align="center">
+  <img src="assets/yuji.gif" width="200" alt="mascot" />
+</p>
 
-<!--
-**hhutso/hhutso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<pre>
+    💼 BS in CS @ NMSU • HCI • HC-AI
+    📖 Applying for PhD Programs in HCI for Fall 2027
+    🎮 Movies • Video Games • Music • Code 
+    🎧 underscores • Jane Remover  • DJ Dave
+</pre>
 
-Here are some ideas to get you started:
+<br>
+<img src="assets/yujidog.gif" height="40" />
+<br><br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://hhutso.github.io/"><img src="https://img.shields.io/badge/site-E8837C?style=for-the-badge" /></a>
+  <a href="https://linkedin.com/in/..."><img src="https://img.shields.io/badge/linkedin-E8837C?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
+
+<!-- if you found this comment, you're the kind of person I want to work with -->
+</div>
