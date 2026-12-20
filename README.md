@@ -8,7 +8,7 @@
 
 <pre>
     💼 BS in CS @ NMSU • HCI • HC-AI
-    📖 Applying for PhD Programs in HCI for Fall 2027
+    📖 Applying for HCI PhD Programs for Fall 2027
     🎮 Movies • Video Games • Music • Code 
     🎧 underscores • Jane Remover  • DJ Dave
 </pre>
