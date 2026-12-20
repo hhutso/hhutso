@@ -13,13 +13,12 @@
     🎧 underscores • Jane Remover  • DJ Dave
 </pre>
 
-<br>
 <img src="assets/yujidog.gif" height="40" />
 <br><br>
 
 <p align="center">
   <a href="https://hhutso.github.io/"><img src="https://img.shields.io/badge/site-E8837C?style=for-the-badge" /></a>
-  <a href="https://linkedin.com/in/..."><img src="https://img.shields.io/badge/linkedin-E8837C?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/hailey-hudson2025/"><img src="https://img.shields.io/badge/linkedin-E8837C?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 <!-- if you found this comment, you're the kind of person I want to work with -->
