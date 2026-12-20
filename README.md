@@ -17,7 +17,7 @@
 <br><br>
 
 <p align="center">
-  <a href="https://hhutso.github.io/" target="_blank"><img src="https://img.shields.io/badge/site-E8837C?style=for-the-badge" /></a>
+  <a href="https://hhutso.github.io/" target="_blank"><img src="https://img.shields.io/badge/portfolio-E8837C?style=for-the-badge" /></a>
   <a href="https://www.linkedin.com/in/hailey-hudson2025/" target="_blank"><img src="https://img.shields.io/badge/linkedin-E8837C?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
