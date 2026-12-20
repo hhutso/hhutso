@@ -21,5 +21,5 @@
   <a href="https://www.linkedin.com/in/hailey-hudson2025/"><img src="https://img.shields.io/badge/linkedin-E8837C?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
-<!-- if you found this comment, you're the kind of person I want to work with -->
+<!-- if you found this comment, HELLOOOOO -->
 </div>
